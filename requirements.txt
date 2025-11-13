@@ -1,0 +1,8 @@
+streamlit
+groq
+pypdf2
+qrcode[pil]
+SpeechRecognition
+sounddevice
+scipy
+python-dotenv
